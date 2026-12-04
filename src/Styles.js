@@ -11,10 +11,22 @@
    elemСlass - название класса, которое проверяется.
 */
 
-export function hasClass(elem, elemClass) {}
+// 1. Проверка наличия класса (возвращает true/false)
+export function hasClass(elem, elemClass) {
+    return elem.classList.contains(elemClass);
+}
 
-export function addClass(elem, elemClass) {}
+// 2. Добавление класса (ничего не возвращает)
+export function addClass(elem, elemClass) {
+    elem.classList.add(elemClass);
+}
 
-export function removeClass(elem, elemClass) {}
+// 3. Удаление класса (ничего не возвращает)
+export function removeClass(elem, elemClass) {
+    elem.classList.remove(elemClass);
+}
 
-export function toggleClass(elem, elemClass) {}
+// 4. Переключение класса (ничего не возвращает)
+export function toggleClass(elem, elemClass) {
+    elem.classList.toggle(elemClass);
+}
